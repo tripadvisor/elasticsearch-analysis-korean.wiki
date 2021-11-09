@@ -1,1 +1,2 @@
-Welcome to the elasticsearch-analysis-korean wiki!
+Hi,
+<h1>enz0 was here</h1>
